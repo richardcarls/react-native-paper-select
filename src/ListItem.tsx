@@ -8,10 +8,10 @@ export type ListItemVariants = 'one-line' | 'two-line' | 'three-line';
 
 export type ListItemProps = {
   variant?: ListItemVariants;
-
+  children?: React.ReactNode;
   leadingContent?: JSX.Element | null;
   trailingContent?: JSX.Element | null;
-} & Omit<TouchableRippleProps, 'style'>;
+} & Omit<TouchableRippleProps, 'style' | 'children'>;
 
 type ListItemStyles = {
   [key in ListItemVariants]: ViewStyle;
