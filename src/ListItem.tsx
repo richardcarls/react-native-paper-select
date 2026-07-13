@@ -11,7 +11,8 @@ export type ListItemProps = {
 
   leadingContent?: JSX.Element | null;
   trailingContent?: JSX.Element | null;
-} & Omit<TouchableRippleProps, 'style'>;
+  children?: React.ReactNode;
+} & Omit<TouchableRippleProps, 'style' | 'children'>;
 
 type ListItemStyles = {
   [key in ListItemVariants]: ViewStyle;
