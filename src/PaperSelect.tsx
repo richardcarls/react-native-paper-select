@@ -189,8 +189,7 @@ type PaperMultiSelectProps<T> = {
 
 /** Props for PaperSelect component */
 export type PaperSelectProps<T> =
-  | PaperMultiSelectProps<T>
-  | PaperSingleSelectProps<T>;
+  PaperMultiSelectProps<T> | PaperSingleSelectProps<T>;
 
 /** Assertion function for narrowing single-select prop types */
 function assertSingle<T>(
