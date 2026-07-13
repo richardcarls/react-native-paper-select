@@ -162,7 +162,8 @@
   },
   "eslintIgnore": [
     "node_modules/",
-    "lib/"
+    "lib/",
+    "__mocks__/"
   ],
   "prettier": {
     "quoteProps": "consistent",
