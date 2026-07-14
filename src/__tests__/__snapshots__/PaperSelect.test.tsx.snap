@@ -4,8 +4,8 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
 <RNCSafeAreaProvider
   onInsetsChange={[Function]}
   style={
-    Array [
-      Object {
+    [
+      {
         "flex": 1,
       },
       undefined,
@@ -16,7 +16,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
     collapsable={false}
     pointerEvents="box-none"
     style={
-      Object {
+      {
         "flex": 1,
       }
     }
@@ -24,13 +24,13 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
     <View
       accessibilityRole="combobox"
       accessibilityState={
-        Object {
+        {
           "disabled": false,
           "expanded": false,
         }
       }
       accessibilityValue={
-        Object {
+        {
           "text": "",
         }
       }
@@ -41,7 +41,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
       >
         <View
           accessibilityState={
-            Object {
+            {
               "busy": undefined,
               "checked": undefined,
               "disabled": undefined,
@@ -50,7 +50,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
             }
           }
           accessibilityValue={
-            Object {
+            {
               "max": undefined,
               "min": undefined,
               "now": undefined,
@@ -70,7 +70,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
           onResponderTerminationRequest={[Function]}
           onStartShouldSetResponder={[Function]}
           style={
-            Object {
+            {
               "height": "100%",
               "left": 0,
               "opacity": 0,
@@ -85,13 +85,13 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
         >
           <View
             style={
-              Array [
-                Object {
+              [
+                {
                   "backgroundColor": "rgba(231, 224, 236, 1)",
                   "borderTopLeftRadius": 4,
                   "borderTopRightRadius": 4,
                 },
-                Object {
+                {
                   "color": "rgba(28, 27, 31, 1)",
                 },
               ]
@@ -100,15 +100,15 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
             <View
               collapsable={false}
               style={
-                Object {
+                {
                   "backgroundColor": "rgba(73, 69, 79, 1)",
                   "bottom": 0,
                   "height": 1,
                   "left": 0,
                   "position": "absolute",
                   "right": 0,
-                  "transform": Array [
-                    Object {
+                  "transform": [
+                    {
                       "scaleY": 0.5,
                     },
                   ],
@@ -120,13 +120,13 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
             <View
               onLayout={[Function]}
               style={
-                Array [
-                  Object {
+                [
+                  {
                     "flexGrow": 1,
                     "paddingBottom": 0,
                     "paddingTop": 0,
                   },
-                  Object {
+                  {
                     "minHeight": 56,
                   },
                 ]
@@ -143,17 +143,17 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                 placeholderTextColor="transparent"
                 selectionColor="rgba(103, 80, 164, 1)"
                 style={
-                  Array [
-                    Object {
+                  [
+                    {
                       "flexGrow": 1,
                       "margin": 0,
                     },
-                    Object {},
-                    Object {
+                    {},
+                    {
                       "paddingBottom": 0,
                       "paddingTop": 0,
                     },
-                    Object {
+                    {
                       "color": "rgba(28, 27, 31, 1)",
                       "fontFamily": "System",
                       "fontSize": 16,
@@ -167,7 +167,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                       "textAlignVertical": "center",
                     },
                     undefined,
-                    Object {
+                    {
                       "marginRight": 40,
                       "paddingRight": 16,
                     },
@@ -181,15 +181,15 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
             </View>
             <View
               style={
-                Array [
-                  Object {
+                [
+                  {
                     "alignItems": "center",
                     "height": 24,
                     "justifyContent": "center",
                     "position": "absolute",
                     "width": 24,
                   },
-                  Object {
+                  {
                     "right": 16,
                     "top": 16,
                   },
@@ -199,13 +199,13 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
               <View
                 collapsable={false}
                 style={
-                  Object {
+                  {
                     "backgroundColor": "transparent",
                     "borderRadius": 20,
                     "height": 40,
                     "margin": 0,
                     "shadowColor": "#000",
-                    "shadowOffset": Object {
+                    "shadowOffset": {
                       "height": 0,
                       "width": 0,
                     },
@@ -219,7 +219,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                 <View
                   collapsable={false}
                   style={
-                    Object {
+                    {
                       "backgroundColor": "transparent",
                       "borderColor": "rgba(28, 27, 31, 0.12)",
                       "borderRadius": 20,
@@ -228,7 +228,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                       "flex": 1,
                       "overflow": "hidden",
                       "shadowColor": "#000",
-                      "shadowOffset": Object {
+                      "shadowOffset": {
                         "height": 0,
                         "width": 0,
                       },
@@ -242,7 +242,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                     accessibilityComponentType="button"
                     accessibilityRole="none"
                     accessibilityState={
-                      Object {
+                      {
                         "busy": undefined,
                         "checked": undefined,
                         "disabled": true,
@@ -251,13 +251,13 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                       }
                     }
                     accessibilityTraits={
-                      Array [
+                      [
                         "button",
                         "disabled",
                       ]
                     }
                     accessibilityValue={
-                      Object {
+                      {
                         "max": undefined,
                         "min": undefined,
                         "now": undefined,
@@ -269,7 +269,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                     collapsable={false}
                     focusable={true}
                     hitSlop={
-                      Object {
+                      {
                         "bottom": 6,
                         "left": 6,
                         "right": 6,
@@ -286,12 +286,12 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                     onResponderTerminationRequest={[Function]}
                     onStartShouldSetResponder={[Function]}
                     style={
-                      Array [
-                        Object {
+                      [
+                        {
                           "overflow": "hidden",
                         },
-                        Array [
-                          Object {
+                        [
+                          {
                             "alignItems": "center",
                             "flexGrow": 1,
                             "justifyContent": "center",
@@ -309,30 +309,30 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
                       pointerEvents="none"
                       selectable={false}
                       style={
-                        Array [
-                          Object {
+                        [
+                          {
                             "color": "rgba(28, 27, 31, 0.38)",
                             "fontSize": 24,
                           },
-                          Array [
-                            Object {
+                          [
+                            {
                               "lineHeight": 24,
-                              "transform": Array [
-                                Object {
+                              "transform": [
+                                {
                                   "scaleX": 1,
                                 },
                               ],
                             },
-                            Object {
+                            {
                               "backgroundColor": "transparent",
                             },
                           ],
-                          Object {
+                          {
                             "fontFamily": "Material Design Icons",
                             "fontStyle": "normal",
                             "fontWeight": "normal",
                           },
-                          Object {},
+                          {},
                         ]
                       }
                     >
@@ -351,7 +351,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
     collapsable={false}
     pointerEvents="box-none"
     style={
-      Object {
+      {
         "bottom": 0,
         "left": 0,
         "position": "absolute",
@@ -363,7 +363,7 @@ exports[`<PaperSelect /> should match snapshot 1`] = `
     <View
       pointerEvents="box-none"
       style={
-        Object {
+        {
           "bottom": 0,
           "justifyContent": "center",
           "left": 0,
