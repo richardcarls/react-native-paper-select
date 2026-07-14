@@ -58,7 +58,7 @@
     "@evilmartians/lefthook": "^1.11.0",
     "@expo/vector-icons": "^14.0.0",
     "@react-native-community/eslint-config": "^3.2.0",
-    "@release-it/conventional-changelog": "^9.0.0",
+    "@release-it/conventional-changelog": "^11.0.1",
     "@testing-library/jest-native": "^5.4.3",
     "@testing-library/react-native": "^12.9.0",
     "@types/jest": "^29.5.0",
@@ -79,7 +79,7 @@
     "react-native-safe-area-context": "^4.14.0",
     "react-native-vector-icons": "^10.0.0",
     "react-test-renderer": "^18.3.0",
-    "release-it": "^17.0.0",
+    "release-it": "^20.2.1",
     "shallow-equal": "^3.1.0",
     "typescript": "^5.8.0"
   },
