@@ -55,7 +55,7 @@
     "@babel/core": "^7.27.0",
     "@babel/preset-env": "^7.27.0",
     "@commitlint/config-conventional": "^19.0.0",
-    "@evilmartians/lefthook": "^1.11.0",
+    "@evilmartians/lefthook": "^2.1.10",
     "@expo/vector-icons": "^14.0.0",
     "@react-native-community/eslint-config": "^3.2.0",
     "@release-it/conventional-changelog": "^9.0.0",
